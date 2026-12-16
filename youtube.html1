@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>youtube</title>
+
+
+  <style>
+    p
+    {
+      font-family: roboto , Arial;
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+    .thumbnail
+    {
+      width: 100%;
+      
+    }
+    .video-title
+    {
+      margin-top: 0px;
+      font-size: 14px;
+      font-weight: 550; 
+      line-height: 20px;
+      margin-bottom: 12px;
+    }
+    /*
+    .video-preview
+    {
+      
+    }*/
+    .serchbox
+    {
+      display:block ;
+    }
+        .video-info-grid
+    {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+    }
+    /* 
+    .channel-pic
+    {
+     display: inline-block;
+      width: 35px;
+      vertical-align: top;
+      background-color: gray;
+      as you can see there is some problem when your use inline-blobk like the back color
+      go too grid file
+    }
+    /*
+    .video-info
+    {
+      display: inline-block;
+      width: 200px;
+      background-color: gray;
+      
+    }*/
+    .profile-pic
+    {
+      width: 100%;
+      border-radius: 100%;
+    }
+    .thumbnail-row
+    {
+      margin-bottom:10px;
+
+    }
+    .video-author,
+    .video-status
+    {
+      font-size: 12px;
+      color: rgb(96, 96, 96);
+    }
+    .video-author
+    {
+      margin-bottom: 4px;
+      
+    }
+    .video-grid{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap: 16px;
+      row-gap: 30px;
+
+
+    }
+  </style>
+</head>
+<body> 
+  <input class="serchbox" type="serchbox"
+   placeholder="serch">
+   <div class="video-grid">
+    <div class="video-preview">
+      <div class="thumbnail-row">  
+        <img class="thumbnail" src="thumbnail-1.png">
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-pic">
+        <img class="profile-pic"
+        src="channel-1.jpeg">
+        </div>
+        <div class="video-info">
+          <p class="video-title">
+          talking thech and AI with google ceo sundar pichaio!
+          </p>
+          <p class="video-author">
+            Marques Brownlee
+          </p>
+
+          <p class="video-status">
+            3.4M views · 6 months ago
+          </p>
+        </div>     
+      </div>
+
+    </div>
+      
+    <div class="video-preview">
+      <img class="thumbnail"
+       src="thumbnail-2.png">
+      <div class="video-info-grid">
+        <div class="channel-pic">
+        <img class="profile-pic"
+        src="channel-2.jpeg">
+        </div>
+        <div class="video-info">
+          <p class="video-title">
+          Try Not To Laugh Challenge #9
+          </p>
+          <p class="video-author">
+            Markiplier
+          </p>
+
+          <p class="video-status">
+            19M views · 4 years ago
+          </p>
+        </div>     
+      </div>
+    </div>
+      <div class="video-preview">
+      <div class="thumbnail-row">  
+        <img class="thumbnail" src="thumbnail-3.png">
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-pic">
+        <img class="profile-pic"
+        src="channel-3.jpeg">
+        </div>
+        <div class="video-info">
+          <p class="video-title">
+          talking thech and AI with google ceo sundar pichaio!
+          </p>
+          <p class="video-author">
+            Marques Brownlee
+          </p>
+
+          <p class="video-status">
+            3.4M views · 6 months ago
+          </p>
+        </div>     
+      </div>
+
+    </div>
+      
+    <div class="video-preview">
+      <img class="thumbnail" src="thumbnail-4.png">
+      <div class="video-info-grid">
+        <div class="channel-pic">
+        <img class="profile-pic"
+        src="channel-4.jpeg">
+        </div>
+        <div class="video-info">
+          <p class="video-title">
+          Try Not To Laugh Challenge #9
+          </p>
+          <p class="video-author">
+            Markiplier
+          </p>
+
+          <p class="video-status">
+            19M views · 4 years ago
+          </p>
+        </div>     
+      </div>
+    </div>
+      <div class="video-preview">
+      <div class="thumbnail-row">  
+        <img class="thumbnail" src="thumbnail-5.png">
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-pic">
+        <img class="profile-pic"
+        src="channel-5.jpeg">
+        </div>
+        <div class="video-info">
+          <p class="video-title">
+          talking thech and AI with google ceo sundar pichaio!
+          </p>
+          <p class="video-author">
+            Marques Brownlee
+          </p>
+
+          <p class="video-status">
+            3.4M views · 6 months ago
+          </p>
+        </div>     
+      </div>
+
+    </div>
+      
+    <div class="video-preview">
+      <img class="thumbnail" src="thumbnail-6.png">
+      <div class="video-info-grid">
+        <div class="channel-pic">
+        <img class="profile-pic"
+        src="channel-6.jpeg">
+        </div>
+        <div class="video-info">
+          <p class="video-title">
+          Try Not To Laugh Challenge #9
+          </p>
+          <p class="video-author">
+            Markiplier
+          </p>
+
+          <p class="video-status">
+            19M views · 4 years ago
+          </p>
+        </div>     
+      </div>
+    </div>
+   </div>
+</body>
+</html>
+<!--if you want to downlod an image you can select inspct button and select at the img and then click code and downlod it for your page -->
